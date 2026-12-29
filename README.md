@@ -12,7 +12,7 @@ This repository pairs software-based schematic automation with a **real-world me
 
 | Field | Project Record |
 | :--- | :--- |
-| **Engineering Collaboration** | Independent engineering partner (individual contractor) collaborating with **[Mikra Plus](https://mikra-plus.ls.rs/rs/)** (engineer Mikica) on ISO A0 technical drawings, mechanical execution, and joint commissioning |
+| **Engineering Collaboration** | Independent engineering partner (individual contractor) collaborating with **[Mikra Plus](https://mikica-ravilic.vercel.app/)** (engineer Mikica) on ISO A0 technical drawings, mechanical execution, and joint commissioning |
 | **Client Facility** | **BRACA VUKOVIC DOO NOVA PAZOVA** |
 | **Legal Representative** | Vladimir Vukovic |
 | **Plant Address** | Karadjordjeva 103, 22330 Nova Pazova, Serbia |
