@@ -34,3 +34,6 @@ python generate_drawing.py
 ## Autor
 **Dušan Balešević** (GitHub handle: `Mark House` / `@MrHouse111`)
 - Portfolio: https://dusan-balesevic.vercel.app
+### ISO A0 Plotter Notes
+Vector output verified at 1189 x 841 mm landscape dimensions with embedded subsetted TrueType outlines.
+
